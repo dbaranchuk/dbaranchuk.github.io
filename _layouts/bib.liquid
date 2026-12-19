@@ -2,12 +2,16 @@
 ---
 <div class="row">
   {% if site.enable_publication_thumbnails %}
-    <div class="col col-sm-3 col-md-2 abbr">
+    <div class="col col-sm-3 col-md-2 abbr text-sm-right">
       {%- if entry.abbr -%}
         {%- assign venue = site.data.venues[entry.abbr] -%}
-        {%- assign venue_label = entry.abbr | append: ' ' | append: entry.year | strip -%}
+        {%- assign venue_label = entry.abbr -%}
+        {%- if entry.year -%}
+          {%- assign short_year = entry.year | slice: -2, 2 -%}
+          {%- assign venue_label = entry.abbr | append: ' ’' | append: short_year -%}
+        {%- endif -%}
         <abbr
-          class="badge rounded w-100 text-wrap text-break"
+          class="badge rounded mw-100 px-2 text-wrap text-break"
           {% if venue.color %}
             style="background-color:{{ venue.color }}"
           {%- endif -%}
