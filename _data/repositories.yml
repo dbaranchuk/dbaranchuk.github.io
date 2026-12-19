@@ -1,9 +1,21 @@
 # Cards on /repositories/ are rendered locally by _includes/repository/repo.liquid.
 # No external service is involved, so the page cannot break when a third-party
 # card renderer goes down. Descriptions are the repos' own GitHub descriptions;
-# star counts are a snapshot taken 2026-09-01 and can be refreshed by hand.
+# star counts are snapshots and can be refreshed by hand.
 
 github_repos:
+  # 2026-12-19
+  - name: dbaranchuk/diffusion-course-and-seminars
+    description: Materials for the VisualGenAI course and Research Seminars on Diffusion Models
+    language: Jupyter Notebook
+    stars: 247
+
+  - name: yandex-research/dlm-mmd
+    description: Official code of "Representation-Space MMD for Diffusion Language Models"
+    language: Python
+    stars: 19
+
+  # 2026-09-01
   - name: yandex-research/switti
     description: "(CVPR 2025) Switti: Designing Scale-Wise Transformers for Text-to-Image Synthesis"
     language: Jupyter Notebook

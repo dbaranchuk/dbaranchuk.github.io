@@ -8,7 +8,7 @@ nav_order: 4
 ---
 
 <p class="repo-intro">
-  Open-source releases accompanying the papers above. More at
+  Research code, course materials, and seminar recordings. More at
   <a href="https://github.com/dbaranchuk">github.com/dbaranchuk</a>.
 </p>
 
