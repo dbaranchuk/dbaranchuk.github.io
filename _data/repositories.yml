@@ -1,10 +1,9 @@
 # Cards on /repositories/ are rendered locally by _includes/repository/repo.liquid.
 # No external service is involved, so the page cannot break when a third-party
 # card renderer goes down. Descriptions are the repos' own GitHub descriptions;
-# star counts are snapshots and can be refreshed by hand.
+# star counts are a snapshot taken 2026-12-19 and can be refreshed by hand.
 
 github_repos:
-  # 2026-12-19
   - name: dbaranchuk/diffusion-course-and-seminars
     description: Materials for the VisualGenAI course and Research Seminars on Diffusion Models
     language: Jupyter Notebook
@@ -15,16 +14,15 @@ github_repos:
     language: Python
     stars: 19
 
-  # 2026-09-01
   - name: yandex-research/switti
     description: "(CVPR 2025) Switti: Designing Scale-Wise Transformers for Text-to-Image Synthesis"
     language: Jupyter Notebook
-    stars: 205
+    stars: 206
 
   - name: yandex-research/swd
     description: "[ICLR'2026] Scale-wise Distillation of Diffusion Models"
     language: Python
-    stars: 124
+    stars: 130
 
   - name: yandex-research/ar-classifier
     description: '[ECCV 2026] Official code of "Revisiting Autoregressive Models for Generative Image Classification"'
@@ -34,12 +32,12 @@ github_repos:
   - name: yandex-research/invertible-cd
     description: "[NeurIPS'2024] Invertible Consistency Distillation for Text-Guided Image Editing in Around 7 Steps"
     language: Python
-    stars: 101
+    stars: 100
 
   - name: yandex-research/vqdm
     description: Official repo for VQDM, a paper on compressing text-to-image diffusion models with vector quantization
     language: Python
-    stars: 33
+    stars: 32
 
   - name: yandex-research/adaptive-diffusion
     description: "[CVPR'2024] Adaptive Teacher-Student Collaboration for Text-Conditional Diffusion Models"
@@ -49,27 +47,27 @@ github_repos:
   - name: yandex-research/tab-ddpm
     description: '[ICML 2023] The official implementation of the paper "TabDDPM: Modelling Tabular Data with Diffusion Models"'
     language: Python
-    stars: 563
+    stars: 569
 
   - name: yandex-research/ddpm-segmentation
     description: Label-Efficient Semantic Segmentation with Diffusion Models (ICLR'2022)
     language: Python
-    stars: 718
+    stars: 716
 
   - name: bigscience-workshop/petals
     description: Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
     language: Python
-    stars: 10531
+    stars: 10753
 
   - name: harsha-simhadri/big-ann-benchmarks
     description: Framework for evaluating ANNS algorithms on billion scale datasets.
     language: Jupyter Notebook
-    stars: 448
+    stars: 455
 
   - name: dbaranchuk/ivf-hnsw
     description: "Code for ECCV2018 paper: Revisiting the Inverted Indices for Billion-Scale Approximate Nearest Neighbors"
     language: C++
-    stars: 218
+    stars: 220
 
   - name: dbaranchuk/learning-to-route
     description: "Code for ICML2019 paper: Learning to Route in Similarity Graphs"
@@ -79,17 +77,17 @@ github_repos:
   - name: dbaranchuk/nns-meets-deep-rl
     description: "Code for paper: Towards Similarity Graphs Constructed by Deep Reinforcement Learning"
     language: C
-    stars: 21
+    stars: 22
 
   - name: ratschlab/GP-VAE
     description: TensorFlow implementation for the GP-VAE model described in https://arxiv.org/abs/1907.04155
     language: Python
-    stars: 144
+    stars: 143
 
   - name: dbaranchuk/memory-efficient-maml
     description: Memory efficient MAML using gradient checkpointing
     language: Jupyter Notebook
-    stars: 86
+    stars: 87
 
   - name: yandex-research/distill-nf
     description: "Code for the paper: Distilling the Knowledge from Conditional Normalizing Flows"
