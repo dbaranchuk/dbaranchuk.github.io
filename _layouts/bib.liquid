@@ -10,12 +10,7 @@
           {%- assign short_year = entry.year | slice: -2, 2 -%}
           {%- assign venue_label = entry.abbr | append: ' ’' | append: short_year -%}
         {%- endif -%}
-        <abbr
-          class="badge rounded w-100 text-wrap text-break"
-          {% if venue.color %}
-            style="background-color:{{ venue.color }}"
-          {%- endif -%}
-        >
+        <abbr class="badge rounded text-wrap text-break" style="width: 100%;{% if venue.color %} background-color: {{ venue.color }};{% endif %}">
           {% if venue.url %}
             <a href="{{ venue.url }}">{{ venue_label }}</a>
           {% else %}

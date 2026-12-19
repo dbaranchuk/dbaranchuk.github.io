@@ -2,7 +2,8 @@
 {% include metadata.liquid %}
 
 <!-- Bootstrap & MDB -->
-<link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}">
+{% comment %}PurgeCSS changes the Bootstrap rules after Jekyll hashes the source file.{% endcomment %}
+<link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url }}?{{ site.time | date: '%s' }}">
 <link
   rel="stylesheet"
   href="{{ site.third_party_libraries.mdb.url.css }}"
